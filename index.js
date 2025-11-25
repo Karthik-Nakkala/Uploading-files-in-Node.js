@@ -37,7 +37,7 @@ app.use(express.urlencoded({extended:false}));
 
 
 app.get('/', (req,res)=>{
-    res.render("homepage");
+    res.render("index");
 })
 
 app.post('/upload',upload.single('profileImage'),(req,res)=>{
